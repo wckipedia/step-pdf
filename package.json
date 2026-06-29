@@ -20,7 +20,7 @@
   "dependencies": {
     "file-type": "^22.0.1",
     "jszip": "^3.10.1",
-    "nanoid": "^5.1.11",
+    "nanoid": "^5.1.16",
     "next": "16.2.7",
     "pdf-lib": "^1.17.1",
     "react": "19.2.7",
