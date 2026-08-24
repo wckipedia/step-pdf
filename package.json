@@ -18,7 +18,7 @@
     "validate": "tsx scripts/validate.ts"
   },
   "dependencies": {
-    "file-type": "^22.0.1",
+    "file-type": "^22.0.2",
     "jszip": "^3.10.1",
     "nanoid": "^5.1.11",
     "next": "16.2.7",
